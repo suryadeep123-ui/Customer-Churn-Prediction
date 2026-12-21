@@ -3,7 +3,7 @@ Customer Churn Prediction - Minor Project
 Intern: Souradeep Mukherjee
 Company: Naviotech Solution
 Algorithm: Random Forest Classifier
-Dataset: Telco Customer Churn (Kaggle)
+Dataset: Telcom Customer Churn (Kaggle)
 """
 
 import pandas as pd
